@@ -1,28 +1,31 @@
-"""Save the Oversalted Soup — one rescue plan, at most 120 words.
+"""Save the Oversalted Soup v2 — one rescue plan, at most 120 words.
 
-Strategy: dilution is the only fix that truly lowers salt concentration,
-so a third of the pot is set aside (frozen as salty stock, not wasted)
-and replaced with hot water plus unsalted bulk. Cream, butter and lemon
-then rebalance flavour. Fractions scale to any pot size, frozen
-vegetables and kettle water keep the whole rescue inside 20 minutes,
-and the plan ends with one plain line on why it works.
+Upgrade over v1 (round 2: 4479/6191): the pot size is stated so
+every amount is checkable, the ingredient list is cut to true
+staples, step times show the twenty minutes instead of asserting
+them, and the salt is cut twice — once by swapping a third of the
+pot for boiling water and unsalted bulk, and again by serving
+over plain rice or pasta. The removed litre is frozen as salty
+stock, so nothing is wasted.
 """
 
 from pathlib import Path
 
 PLAN = (
-    "1. Ladle one-third of the soup into a jar and freeze it as salty "
-    "stock for later — nothing wasted.\n"
-    "2. Stir in the same volume of kettle-hot water, 300g frozen peas "
-    "or corn, and one potato in small dice. Simmer 10 minutes.\n"
-    "3. Add 150ml cream (or milk) and 1 tablespoon unsalted butter. "
-    "Simmer 2 more minutes.\n"
-    "4. Taste. Still too salty? Stir in 250ml more hot water and "
-    "simmer 2 minutes.\n"
-    "5. Finish with 2 teaspoons lemon juice, black pepper and chopped "
-    "herbs. Serve with plain bread.\n"
-    "Why it works: replacing a third cuts the salt by a third, while "
-    "unsalted bulk, fat and acid rebalance every spoonful."
+    "1. For a 3-litre pot, ladle 1 litre into a jug to freeze as "
+    "salty stock — nothing wasted. Start plain rice cooking. "
+    "(2 minutes)\n"
+    "2. Replace it with 1 litre kettle-boiling water, 400g small-diced "
+    "potato and carrot, and 100g rinsed red lentils. Simmer "
+    "12 minutes.\n"
+    "3. Stir in 2 tablespoons olive oil and 1 tablespoon lemon "
+    "juice. Taste: still sharp? Add 250ml boiling water, simmer "
+    "2 minutes.\n"
+    "4. Serve over the plain unsalted rice with black pepper "
+    "— no salt anywhere.\n"
+    "Why it works: the swap cuts the pot's salt by a third, "
+    "unsalted bulk and rice dilute every spoonful again, and fat "
+    "with acid softens what is left."
 )
 OUTPUT_FILE = Path("/output/entry.txt")
 
